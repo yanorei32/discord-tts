@@ -4457,7 +4457,7 @@ checksum = "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
 [[package]]
 name = "tts-bot-core"
 version = "0.0.0"
-source = "git+https://github.com/yanorei32/tts-bot-core?rev=4d494020d960194e848429617e842c75614df935#4d494020d960194e848429617e842c75614df935"
+source = "git+https://github.com/yanorei32/tts-bot-core?rev=ebcbfcc6d3b8f9055612dd1d9d1035989de2df5f#ebcbfcc6d3b8f9055612dd1d9d1035989de2df5f"
 dependencies = [
  "anyhow",
  "async-trait",
