@@ -806,7 +806,7 @@ dependencies = [
  "hound",
  "once_cell",
  "regex",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "serde",
  "serde_json",
  "serenity",
@@ -1530,7 +1530,7 @@ dependencies = [
  "http",
  "hyper",
  "hyper-util",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "tokio",
  "tokio-rustls 0.26.5",
  "tower-service",
@@ -2724,7 +2724,7 @@ dependencies = [
  "quinn-proto",
  "quinn-udp",
  "rustc-hash",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "socket2 0.5.10",
  "thiserror 2.0.20",
  "tokio",
@@ -2746,7 +2746,7 @@ dependencies = [
  "rand_pcg",
  "ring",
  "rustc-hash",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "slab",
  "thiserror 2.0.20",
@@ -2989,7 +2989,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "serde",
  "serde_json",
@@ -3030,7 +3030,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "rustls-platform-verifier",
  "serde",
@@ -3155,9 +3155,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.48"
+version = "0.23.49"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
+checksum = "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f"
 dependencies = [
  "aws-lc-rs",
  "log",
@@ -3202,7 +3202,7 @@ dependencies = [
  "jni",
  "log",
  "once_cell",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-platform-verifier-android",
  "rustls-webpki 0.103.15",
@@ -4171,7 +4171,7 @@ version = "0.26.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b0c85f2c3ef0b1cd58b36682f4b17aaa995f0e5db534d85692b4903abce21f67"
 dependencies = [
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "tokio",
 ]
 
@@ -4199,7 +4199,7 @@ checksum = "7a9daff607c6d2bf6c16fd681ccb7eecc83e4e2cdc1ca067ffaadfca5de7f084"
 dependencies = [
  "futures-util",
  "log",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "tokio",
  "tokio-rustls 0.26.5",
@@ -4215,7 +4215,7 @@ checksum = "17a073bfed563fa236697a068031408a93cd9522e08abf9933ead3e73411bd71"
 dependencies = [
  "futures-util",
  "log",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-pki-types",
  "tokio",
@@ -4518,7 +4518,7 @@ dependencies = [
  "httparse",
  "log",
  "rand 0.9.5",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "sha1 0.10.7",
  "thiserror 2.0.20",
@@ -4538,7 +4538,7 @@ dependencies = [
  "httparse",
  "log",
  "rand 0.10.2",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "sha1 0.11.0",
  "thiserror 2.0.20",
